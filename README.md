@@ -22,7 +22,7 @@ Built an **LLM-as-a-Judge** evaluation framework to benchmark Retrieval-Augmente
 
 ---
 
-# 🤖 AI & LLM Engineering
+## 🤖 AI & LLM Engineering
 
 ![AI Systems](https://img.shields.io/badge/AI_Systems-111111?style=for-the-badge)
 ![Agentic AI](https://img.shields.io/badge/Agentic_AI-111111?style=for-the-badge)
@@ -37,7 +37,7 @@ Built an **LLM-as-a-Judge** evaluation framework to benchmark Retrieval-Augmente
 
 ---
 
-# ⚙️ AI Frameworks & Infrastructure
+## ⚙️ AI Frameworks & Infrastructure
 
 ![LangGraph](https://img.shields.io/badge/LangGraph-111111?style=for-the-badge)
 ![LangChain](https://img.shields.io/badge/LangChain-111111?style=for-the-badge)
@@ -51,7 +51,7 @@ Built an **LLM-as-a-Judge** evaluation framework to benchmark Retrieval-Augmente
 
 ---
 
-# ☁️ Cloud • Backend • DevOps
+## ☁️ Cloud • Backend • DevOps
 
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-111111?style=for-the-badge)
 ![Cloud Run](https://img.shields.io/badge/Cloud_Run-111111?style=for-the-badge)
@@ -65,7 +65,7 @@ Built an **LLM-as-a-Judge** evaluation framework to benchmark Retrieval-Augmente
 
 ---
 
-# 💻 Languages & Core Engineering
+## 💻 Languages & Core Engineering
 
 ![Python](https://img.shields.io/badge/Python-111111?style=for-the-badge)
 ![SQL](https://img.shields.io/badge/SQL-111111?style=for-the-badge)
