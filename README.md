@@ -1,62 +1,80 @@
-# Hi, I'm Danish 👋
+# Danish Shaikh
 
-I build AI applications and the backend services needed to support them. My technical experience centers on building RAG pipelines and orchestrating multi-agent workflows. 
-I am also actively expanding my cloud skills currently learning how to containerize services and deploy infrastructure on GCP.
+> *Modern AI isn't defined by a single technology it's built by connecting models, retrieval, reasoning, evaluation, and cloud into reliable intelligent systems.*
 
----
-
-## ⚙️ What I Build
-
-- **Applied AI Integrations:** Building practical applications that connect LLMs to real-world data and user inputs.
-- **Semantic Retrieval (RAG):** Handling document ingestion, text chunking, vector embeddings, and context-grounded response generation.
-- **Multi-Agent Workflows:** Using LangGraph to experiment with multi-step reasoning pipelines that route queries logically.
-- **Backend Services:** Developing FastAPI backends to serve AI models and manage data flow.
-- **Cloud Exploration:** Progressively learning GCP, Terraform, Github Actions and Kubernetes to understand how AI applications are hosted and scaled in the real world.
-
----
-
-## 🛠️ Tech Stack
-
-### AI & Data
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-000000?style=flat-square)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![Generative AI](https://img.shields.io/badge/Generative_AI-000000?style=flat-square)
-![LangGraph](https://img.shields.io/badge/LangGraph-000000?style=flat-square)
-![FAISS](https://img.shields.io/badge/FAISS-000000?style=flat-square)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-
-### Backend & APIs
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-005571?style=flat-square)
-
-### Cloud & DevOps
-![Google Cloud](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=google-cloud&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+I enjoy designing and building end-to-end AI applications that combine foundation models, autonomous agents, retrieval pipelines, fine-tuning, evaluation, and scalable cloud infrastructure. My work spans healthcare, cybersecurity, finance, and developer tooling, with a focus on building practical AI systems that are reliable, explainable, and deployable.
 
 ---
 
 ## 🚀 Featured Projects
 
-### [Multi-Agent RAG System](https://github.com/DanishShaikh18/Multi-Agent-RAG-System)
-Developed a multi-agent workflow using LangGraph to handle query intent classification, semantic retrieval, and response generation. Built a document ingestion pipeline with LangChain for text chunking and vector embeddings, integrating a FAISS index for semantic search.
-*Stack: Python, LangGraph, LangChain, Gemini, FAISS, Streamlit*
+### 🤖 Agentic QA Fuzzer
+Autonomous **ReAct** agent leveraging **MCP** to understand OpenAPI specifications, intelligently fuzz REST APIs, discover server-side failures, and automatically generate **pytest** regression tests.
 
-### [LLM Evaluation Pipeline](https://github.com/DanishShaikh18/LLM-Evaluation-Pipeline)
-Developed an LLM-as-a-judge evaluation framework using Gemini to assess semantic answer quality against benchmark datasets. Implemented structured output validation via Pydantic to quantify Correctness, Completeness, Relevance, and Hallucination Risk.
-*Stack: Python, Gemini, LangChain, FAISS, Pydantic*
+### ☁️ Fine-Tuned Log-to-JSON Parser
+Fine-tuned **Llama-3.2-1B** using **QLoRA**, optimized with **GGUF + llama.cpp**, and deployed on **Google Cloud Run** for CPU-based structured log parsing, PII redaction, and serverless edge inference.
 
-### [Serverless FastAPI Platform](https://github.com/DanishShaikh18/serverless_fastapi_platform)
-Deployed a containerized FastAPI application on Google Cloud Run utilizing Docker. Provisioned cloud infrastructure via Terraform and configured an Nginx reverse proxy. Automated deployments triggered on code commits using GitHub Actions.
-*Stack: FastAPI, Docker, GCP, Terraform, GitHub Actions, Nginx*
+### 📚 Multi-Agent RAG System
+Enterprise-grade **Multi-Agent RAG** workflow using **LangGraph**, adaptive retrieval, validation agents, semantic search, and AI guardrails to generate grounded, source-backed responses.
+
+### 🧪 LLM Evaluation Pipeline
+Built an **LLM-as-a-Judge** evaluation framework to benchmark Retrieval-Augmented Generation systems using semantic correctness, completeness, relevance, and hallucination analysis.
 
 ---
 
-## 📬 Connect
+# 🤖 AI & LLM Engineering
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Danish%20Shaikh-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/danish-shaikh-b6442a212/)
-[![Email](https://img.shields.io/badge/Email-danish89761@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:danish89761@gmail.com)
+![AI Systems](https://img.shields.io/badge/AI_Systems-111111?style=for-the-badge)
+![Agentic AI](https://img.shields.io/badge/Agentic_AI-111111?style=for-the-badge)
+![Multi-Agent Systems](https://img.shields.io/badge/Multi--Agent_Systems-111111?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-111111?style=for-the-badge)
+![Fine-Tuning](https://img.shields.io/badge/Fine--Tuning-111111?style=for-the-badge)
+![LLM Evaluation](https://img.shields.io/badge/LLM_Evaluation-111111?style=for-the-badge)
+![AI Guardrails](https://img.shields.io/badge/AI_Guardrails-111111?style=for-the-badge)
+![Context Engineering](https://img.shields.io/badge/Context_Engineering-111111?style=for-the-badge)
+![Tool Calling](https://img.shields.io/badge/Tool_Calling-111111?style=for-the-badge)
+![Function Calling](https://img.shields.io/badge/Function_Calling-111111?style=for-the-badge)
+
+---
+
+# ⚙️ AI Frameworks & Infrastructure
+
+![LangGraph](https://img.shields.io/badge/LangGraph-111111?style=for-the-badge)
+![LangChain](https://img.shields.io/badge/LangChain-111111?style=for-the-badge)
+![Model Context Protocol](https://img.shields.io/badge/MCP-111111?style=for-the-badge)
+![Google ADK](https://img.shields.io/badge/Google_ADK-111111?style=for-the-badge)
+![Gemini API](https://img.shields.io/badge/Gemini_API-111111?style=for-the-badge)
+![FAISS](https://img.shields.io/badge/FAISS-111111?style=for-the-badge)
+![Sentence Transformers](https://img.shields.io/badge/Sentence_Transformers-111111?style=for-the-badge)
+![llama.cpp](https://img.shields.io/badge/llama.cpp-111111?style=for-the-badge)
+![Unsloth](https://img.shields.io/badge/Unsloth-111111?style=for-the-badge)
+
+---
+
+# ☁️ Cloud • Backend • DevOps
+
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-111111?style=for-the-badge)
+![Cloud Run](https://img.shields.io/badge/Cloud_Run-111111?style=for-the-badge)
+![Vertex AI](https://img.shields.io/badge/Vertex_AI-111111?style=for-the-badge)
+![FastAPI](https://img.shields.io/badge/FastAPI-111111?style=for-the-badge)
+![REST APIs](https://img.shields.io/badge/REST_APIs-111111?style=for-the-badge)
+![Docker](https://img.shields.io/badge/Docker-111111?style=for-the-badge)
+![Terraform](https://img.shields.io/badge/Terraform-111111?style=for-the-badge)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-111111?style=for-the-badge)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111111?style=for-the-badge)
+
+---
+
+# 💻 Languages & Core Engineering
+
+![Python](https://img.shields.io/badge/Python-111111?style=for-the-badge)
+![SQL](https://img.shields.io/badge/SQL-111111?style=for-the-badge)
+![Git](https://img.shields.io/badge/Git-111111?style=for-the-badge)
+![Linux](https://img.shields.io/badge/Linux-111111?style=for-the-badge)
+
+---
+
+## 🌐 Connect
+
+- 💼 **LinkedIn:** https://linkedin.com/in/danishshaikh-b6442a212
+- 📧 **Email:** danish89761@gmail.com
