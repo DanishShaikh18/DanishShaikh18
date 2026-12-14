@@ -1,64 +1,47 @@
 # Danish Shaikh
 
-I build AI systems that reason and act, not just respond autonomous agents, retrieval pipelines, fine-tuned models, and the cloud infrastructure that runs them. My work spans healthcare, cybersecurity, and developer tooling, with a focus on understanding *why* an architecture works, not just shipping a demo.
+**Applied AI · LLM evaluation · Cloud engineering**  
+Navi Mumbai, India · [LinkedIn](https://www.linkedin.com/in/danish-shaikh-b6442a212/) · [Email](mailto:danish89761@gmail.com) · [LeetCode](https://leetcode.com/u/danishshaikh18/)
 
----
+I build AI applications in Python. I’m especially interested in what happens when an agent has conflicting information, needs someone to review a decision, or generates code for the wrong API version.
 
-## 🚀 Featured Projects
+## Current research · [CloudBench AI](https://github.com/DanishShaikh18/cloudbench-ai)
 
-### ☁️ Fine-Tuned Log-to-JSON Parser
-Fine-tuned **Llama-3.2-1B** using **QLoRA**, quantized with **GGUF + llama.cpp**, and deployed on **Google Cloud Run** for CPU-only, serverless log parsing and PII redaction cost-engineered end to end, from training to a scale-to-zero production deployment.
+**Can a model write code for the version of a cloud API you actually use?**
 
-### 🤖 Agentic QA Fuzzer
-Autonomous **ReAct** agent built in **LangGraph**, using the **Model Context Protocol (MCP)** to isolate reasoning from tool execution. Parses OpenAPI schemas, mutates payloads to surface unhandled server exceptions, and auto-generates **pytest** regression tests for every discovered bug.
+For my MCA research, I compared four approaches using the same model on 20 tasks involving Google Cloud, Python SDKs, Terraform and debugging. Eleven tasks specified a package or provider version.
 
-### 📚 Multi-Agent RAG System
-A 5-agent **RAG** pipeline in **LangGraph** Guardrail, Research, Retrieval, Response, and Validation agents working together to deliver grounded, source-attributed answers over PDF documents using **FAISS** semantic search.
+| Approach | Fully correct | Version compatible |
+| --- | ---: | ---: |
+| Base model | 6/20 | 10/11 |
+| Retrieval-augmented generation (RAG) | 14/20 | 11/11 |
+| Supervised fine-tuning (SFT) | 8/20 | 6/11 |
+| Retrieval-augmented fine-tuning (RAFT) | 16/20 | 11/11 |
 
-### 🧪 LLM Evaluation Pipeline
-An **LLM-as-a-Judge** framework for benchmarking RAG system outputs on correctness, completeness, relevance, and hallucination risk.
+Both retrieval approaches passed every version check, yet both missed some tasks. That’s why I score version compatibility and overall correctness separately.
 
----
+This is a small pilot. I didn’t run generated code against live cloud services or apply Terraform changes.
 
-## 🤖 AI & LLM
+[Explore the tasks](https://github.com/DanishShaikh18/cloudbench-ai/blob/HEAD/frontend/src/data/benchmark_tasks.json) · [Read the rubric](https://github.com/DanishShaikh18/cloudbench-ai/blob/HEAD/frontend/src/data/rubric.json) · [Inspect the results](https://github.com/DanishShaikh18/cloudbench-ai/blob/HEAD/frontend/src/data/semantic_metrics_verified.json)
 
-![Agentic AI](https://img.shields.io/badge/Agentic_AI-4B0082?style=for-the-badge)
-![Multi-Agent Systems](https://img.shields.io/badge/Multi--Agent_Systems-4B0082?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG-4B0082?style=for-the-badge)
-![Fine-Tuning](https://img.shields.io/badge/Fine--Tuning-4B0082?style=for-the-badge)
-![LLM Evaluation](https://img.shields.io/badge/LLM_Evaluation-4B0082?style=for-the-badge)
-![AI Guardrails](https://img.shields.io/badge/AI_Guardrails-4B0082?style=for-the-badge)
-![Tool Calling](https://img.shields.io/badge/Tool_Calling-4B0082?style=for-the-badge)
+## Selected projects
 
-## ⚙️ Frameworks & Tools
+| Project | What I built |
+| --- | --- |
+| [Bank Research Gateway](https://github.com/DanishShaikh18/Bank-Research-Gateway) | A Google ADK agent that routes questions between internal policies and web search, with checks for sensitive data before external calls. |
+| [Expense Approval Agent](https://github.com/DanishShaikh18/Expense-Approval-Agent) | A LangGraph workflow that checks receipts for duplicates and policy violations in parallel, then saves progress when a reviewer needs to step in. |
+| [Log-to-JSON Parser](https://github.com/DanishShaikh18/Fine-Tuned-Log-to-JSON-Parser) | A Llama 3.2 1B model fine-tuned with QLoRA to extract structured data from logs. I deployed it for CPU inference on Cloud Run. |
+| [Multi-Agent RAG](https://github.com/DanishShaikh18/Multi-Agent-RAG-System) | A document assistant that retrieves passages with FAISS, removes duplicate results and cites the source pages. |
+| [LLM Evaluation Pipeline](https://github.com/DanishShaikh18/LLM-Evaluation-Pipeline) | An LLM judge that compares generated answers with references and explains its scores for correctness, completeness, relevance and hallucination risk. |
 
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3D5A?style=for-the-badge)
-![LangChain](https://img.shields.io/badge/LangChain-1C3D5A?style=for-the-badge&logo=langchain&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-1C3D5A?style=for-the-badge)
-![Google ADK](https://img.shields.io/badge/Google_ADK_(Building)-1C3D5A?style=for-the-badge)
-![Gemini API](https://img.shields.io/badge/Gemini_API-1C3D5A?style=for-the-badge&logo=googlegemini&logoColor=white)
-![FAISS](https://img.shields.io/badge/FAISS-1C3D5A?style=for-the-badge)
-![llama.cpp](https://img.shields.io/badge/llama.cpp-1C3D5A?style=for-the-badge)
-![Unsloth](https://img.shields.io/badge/Unsloth-1C3D5A?style=for-the-badge)
+## Tools I use
 
-## ☁️ Cloud & Backend
+- **AI and retrieval** · LangGraph, Google ADK, LangChain, Gemini, FAISS, ChromaDB, pgvector
+- **Model training and inference** · Unsloth, QLoRA, GGUF, llama.cpp
+- **Backend and cloud** · Python, FastAPI, PostgreSQL, Docker, Google Cloud, Terraform, GitHub Actions
 
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-0B5F42?style=for-the-badge&logo=googlecloud&logoColor=white)
-![Vertex AI Agent Platform](https://img.shields.io/badge/Vertex_AI_Agent_Platform-0B5F42?style=for-the-badge)
-![Cloud Run](https://img.shields.io/badge/Cloud_Run-0B5F42?style=for-the-badge&logo=googlecloud&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-0B5F42?style=for-the-badge&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-0B5F42?style=for-the-badge&logo=docker&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0B5F42?style=for-the-badge&logo=postgresql&logoColor=white)
+## Beyond code
 
-## 💻 Languages
+I’m completing my MCA in 2027. I’ve contributed to healthcare software, led operations at GDG on Campus and co-founded Vertex, a developer community that grew to 450+ members.
 
-![Python](https://img.shields.io/badge/Python-6B2D2D?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-6B2D2D?style=for-the-badge)
-![Git](https://img.shields.io/badge/Git-6B2D2D?style=for-the-badge&logo=git&logoColor=white)
-
----
-
-## 🌐 Connect
-
-- 💼 **LinkedIn:** https://linkedin.com/in/danishshaikh-b6442a212
-- 📧 **Email:** danish89761@gmail.com
+*A little better with every iteration.*
