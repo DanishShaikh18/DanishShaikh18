@@ -1,47 +1,87 @@
-# Danish Shaikh
+<h1 align="center">Hey, I’m Danish Shaikh 👋</h1>
 
-**Applied AI · LLM evaluation · Cloud engineering**  
-Navi Mumbai, India · [LinkedIn](https://www.linkedin.com/in/danish-shaikh-b6442a212/) · [Email](mailto:danish89761@gmail.com) · [LeetCode](https://leetcode.com/u/danishshaikh18/)
+<p align="center">
+  <strong>Give me a problem, a little time, and access to the docs.</strong><br>
+  Applied AI · Cloud Engineering · Navi Mumbai, India
+</p>
 
-I build AI applications in Python. I’m especially interested in what happens when an agent has conflicting information, needs someone to review a decision, or generates code for the wrong API version.
+<p align="center">
+  <a href="https://www.linkedin.com/in/danish-shaikh-b6442a212/">LinkedIn</a> ·
+  <a href="mailto:danish89761@gmail.com">Email</a> ·
+  <a href="https://leetcode.com/u/danishshaikh18/">LeetCode</a> ·
+  <a href="https://github.com/DanishShaikh18?tab=repositories">Repositories</a>
+</p>
 
-## Current research · [CloudBench AI](https://github.com/DanishShaikh18/cloudbench-ai)
+### `$ whoami`
 
-**Can a model write code for the version of a cloud API you actually use?**
+I like the part of a problem where I have a few pieces, half a plan, and a new library to figure out. I usually start by getting one small example working. Then I change the input and see what breaks.
 
-For my MCA research, I compared four approaches using the same model on 20 tasks involving Google Cloud, Python SDKs, Terraform and debugging. Eleven tasks specified a package or provider version.
+Lately, that’s taken me from fine-tuning a small language model to getting it running on a CPU in Google Cloud. One question I’d still like to test is whether a simpler parser could do the job just as well.
 
-| Approach | Fully correct | Version compatible |
-| --- | ---: | ---: |
-| Base model | 6/20 | 10/11 |
-| Retrieval-augmented generation (RAG) | 14/20 | 11/11 |
-| Supervised fine-tuning (SFT) | 8/20 | 6/11 |
-| Retrieval-augmented fine-tuning (RAFT) | 16/20 | 11/11 |
+```python
+def learn(stack):
+    tabs = ["quickstart"]
+    while still_curious(stack):
+        tabs.append("just one more example")
+    return tabs  # unreachable
+```
 
-Both retrieval approaches passed every version check, yet both missed some tasks. That’s why I score version compatibility and overall correctness separately.
+### `$ ls ./toolbox`
 
-This is a small pilot. I didn’t run generated code against live cloud services or apply Terraform changes.
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,fastapi,postgres,docker,gcp,terraform,githubactions,linux&amp;perline=8" alt="Python, FastAPI, PostgreSQL, Docker, Google Cloud, Terraform, GitHub Actions and Linux" width="380">
+</p>
 
-[Explore the tasks](https://github.com/DanishShaikh18/cloudbench-ai/blob/HEAD/frontend/src/data/benchmark_tasks.json) · [Read the rubric](https://github.com/DanishShaikh18/cloudbench-ai/blob/HEAD/frontend/src/data/rubric.json) · [Inspect the results](https://github.com/DanishShaikh18/cloudbench-ai/blob/HEAD/frontend/src/data/semantic_metrics_verified.json)
-
-## Selected projects
-
-| Project | What I built |
+| What I work on | Tools I reach for |
 | --- | --- |
-| [Bank Research Gateway](https://github.com/DanishShaikh18/Bank-Research-Gateway) | A Google ADK agent that routes questions between internal policies and web search, with checks for sensitive data before external calls. |
-| [Expense Approval Agent](https://github.com/DanishShaikh18/Expense-Approval-Agent) | A LangGraph workflow that checks receipts for duplicates and policy violations in parallel, then saves progress when a reviewer needs to step in. |
-| [Log-to-JSON Parser](https://github.com/DanishShaikh18/Fine-Tuned-Log-to-JSON-Parser) | A Llama 3.2 1B model fine-tuned with QLoRA to extract structured data from logs. I deployed it for CPU inference on Cloud Run. |
-| [Multi-Agent RAG](https://github.com/DanishShaikh18/Multi-Agent-RAG-System) | A document assistant that retrieves passages with FAISS, removes duplicate results and cites the source pages. |
-| [LLM Evaluation Pipeline](https://github.com/DanishShaikh18/LLM-Evaluation-Pipeline) | An LLM judge that compares generated answers with references and explains its scores for correctness, completeness, relevance and hallucination risk. |
+| Agents and human review | Google ADK, LangGraph, Gemini, Pydantic |
+| Retrieval and evaluation | FAISS, pgvector, Qdrant, LLM judges |
+| Fine-tuning and inference | Unsloth, QLoRA, GGUF, llama.cpp |
+| APIs and deployment | Python, FastAPI, PostgreSQL, Cloud Run, Docker |
 
-## Tools I use
+### `$ git log --oneline --life`
 
-- **AI and retrieval** · LangGraph, Google ADK, LangChain, Gemini, FAISS, ChromaDB, pgvector
-- **Model training and inference** · Unsloth, QLoRA, GGUF, llama.cpp
-- **Backend and cloud** · Python, FastAPI, PostgreSQL, Docker, Google Cloud, Terraform, GitHub Actions
+```diff
++ Studying how AI models handle conflicting cloud docs for my MCA
++ Contributed to patient queues and report generation at SehatNXT
++ Led operations for GDG on Campus
++ Helped hospital staff troubleshoot clinical software at Apollo
++ Co-founded Vertex, a developer community that grew to 450+ members
+```
 
-## Beyond code
+### `$ cat curiosity.md`
 
-I’m completing my MCA in 2027. I’ve contributed to healthcare software, led operations at GDG on Campus and co-founded Vertex, a developer community that grew to 450+ members.
+Pick a question to see how I’d approach it.
 
-*A little better with every iteration.*
+<details>
+<summary><strong>Two versions of the docs disagree. Which one wins?</strong></summary>
+
+I’d check the installed package version first. Then I’d score two things separately. Does the answer use an API that exists in that version? Does it actually solve the task? A model can get the first one right and still miss the second.
+
+[Explore my cloud engineering experiments](https://github.com/DanishShaikh18/cloudbench-ai)
+
+</details>
+
+<details>
+<summary><strong>When should an AI agent hand the keyboard back?</strong></summary>
+
+Imagine two receipts with the same amount and date. That’s enough to flag a possible duplicate. I’d let a reviewer decide whether to reject it, save the workflow state, and resume from that decision.
+
+[See the expense review workflow](https://github.com/DanishShaikh18/Expense-Approval-Agent)
+
+</details>
+
+<details>
+<summary><strong>Would I fine-tune a model to parse logs?</strong></summary>
+
+I did. If I were choosing a solution for a team, I’d first try a rule-based parser on the same unseen logs. I’d compare field accuracy, invalid JSON, and CPU latency before deciding whether the model earns its keep.
+
+[See the log parser](https://github.com/DanishShaikh18/Fine-Tuned-Log-to-JSON-Parser)
+
+</details>
+
+### `$ connect`
+
+I’m available immediately for applied AI and cloud engineering roles. Working on something with a few missing pieces? [Tell me what you’re trying to build.](mailto:danish89761@gmail.com)
+
+<p align="center"><em>A little better with every iteration.</em></p>
